@@ -1,6 +1,7 @@
 1. Trebuie să aveți posibilitatea de a rula git în terminal (powershell / git bash)
 1. Clonați proiectul de pe https://github.com/PABD21/pse (git clone)
 1. Faceți un fork al proiectului - mergeți pe https://github.com/PABD21/pse și alegeți "fork" în dreapta sus
+1. Adaugați repository-ul personal cu "git remote add pers URL-personal", unde URL-personal este adresa forkului vostru
 1. Instalați binarul symfony (care permite rularea unor unelte în terminal) https://symfony.com/download
 1. Instalați composer (manager de pachete) https://getcomposer.org/download/
 1. Rulați "composer install" în folderul de proiect (Verificați că nu aveți erori)
